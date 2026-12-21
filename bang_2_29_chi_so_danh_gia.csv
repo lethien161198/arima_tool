@@ -1,0 +1,6 @@
+﻿Chuỗi thời gian,Mô hình,RMSE,MAE,MAPE (%)
+Toàn trường,"ARIMA(1,1,0)",202.46,200.05,134.4
+Giáo dục Tiểu học (ĐH),"ARIMA(1,1,1)",73.32,71.22,277.33
+Kế toán (ĐH),"ARIMA(0,1,0)",17.46,17.0,43.87
+Giáo dục Mầm non (ĐH),"ARIMA(2,1,2)",35.32,34.0,162.79
+Du lịch (ĐH),"ARIMA(0,1,0)",67.8,54.0,85.36

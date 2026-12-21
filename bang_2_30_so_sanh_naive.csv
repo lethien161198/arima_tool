@@ -1,0 +1,6 @@
+﻿Chuỗi thời gian,RMSE ARIMA,RMSE Naive,Chênh lệch,Kết luận
+Toàn trường,202.46,209.06,-6.6,ARIMA tốt hơn
+Giáo dục Tiểu học (ĐH),73.32,75.08,-1.76,ARIMA tốt hơn
+Kế toán (ĐH),17.46,17.46,0.0,Tương đương
+Giáo dục Mầm non (ĐH),35.32,39.4,-4.08,ARIMA tốt hơn
+Du lịch (ĐH),67.8,67.8,0.0,Tương đương
